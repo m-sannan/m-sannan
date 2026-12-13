@@ -1,105 +1,48 @@
-<p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Sannan (Mohammed Sannan V S) — World 1-1 Product Manager, World 1-2 Designer" />
-</p>
+<img src="./assets/banner.svg" width="100%" alt="Hi, I’m Sannan." />
 
-# Sannan — Mohammed Sannan V S
+I’m a product manager based in Bangalore. At [Alyve Health](https://www.alyve.health/), I work on how people book a consultation, order medicines and pay for care.
 
-I'm **Sannan** (**Mohammed Sannan V S**), a Product Manager at [Alyve Health](https://www.alyve.health/) in **Bangalore, India** (previously **CustomerGlu**) and builder of weekend software tools, Chrome extensions, and AI experiments.
+I started out designing packaging on Fiverr. Somewhere between designing boxes and working on software, I picked up a habit of building things for problems I keep running into.
 
-By day I build consumer health and UPI payment products at [Alyve Health](https://www.alyve.health/). On weekends I get annoyed by a 15-second workflow problem and prototype or ship a small software tool to eliminate it.
+[Portfolio](https://msannan.vercel.app/) · [Writing](https://msannan.vercel.app/writing) · [LinkedIn](https://www.linkedin.com/in/mohammedsannan/) · [Email](mailto:msannan121@gmail.com)
 
-<p align="center">
-  <a href="https://msannan.vercel.app/"><img src="https://img.shields.io/badge/🎮_Portfolio-msannan.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://msannan.vercel.app/blog.html"><img src="https://img.shields.io/badge/📜_Blog-16_case_studies-1f2937?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Blog & Case Studies" /></a>
-  <a href="https://www.linkedin.com/in/mohammedsannan/"><img src="https://img.shields.io/badge/LinkedIn-mohammedsannan-%230077B5.svg?style=for-the-badge&logo=LinkedIn&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/sannanvs"><img src="https://img.shields.io/badge/X-@sannanvs-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://www.producthunt.com/@sannan"><img src="https://img.shields.io/badge/Product_Hunt-@sannan-DA552F?style=for-the-badge&logo=producthunt&logoColor=white" alt="Product Hunt" /></a>
-</p>
+## Two things I’ve been working on
 
----
+### <img src="./assets/sheeto.svg" width="24" alt="" /> [Sheeto](https://github.com/m-sannan/Sheeto)
 
-## 🏰 Stages & Progression
+I’d download a CSV and immediately upload it again, just to open it in Google Sheets. That felt like a silly thing to keep doing.
 
-<p align="center">
-  <img src="./assets/stages.svg" width="100%" alt="Stages and Progression - Career World Map" />
-</p>
+With Sheeto set as the default app, I double-click the file and a new Google Sheet opens in my browser. It works with Excel files too.
 
----
+[How I built it](https://msannan.vercel.app/work/sheeto) · [Get Sheeto](https://6014760986164.gumroad.com/l/sheeto) · [Source](https://github.com/m-sannan/Sheeto)
 
-## 🍄 Power-Ups Shipped
+### <img src="./assets/vistle.svg" width="24" alt="" /> [Vistle](https://github.com/m-sannan/vistle)
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://otherspe.vercel.app/">
-        <img src="./assets/card-otherspe.svg" width="100%" alt="OthersPe" />
-      </a>
-      <br />
-      <a href="https://otherspe.vercel.app/"><img src="https://img.shields.io/badge/🚀_Live_Demo-00A800?style=flat-square&logoColor=white" alt="Demo" /></a>
-      <a href="https://msannan.vercel.app/otherspe.html"><img src="https://img.shields.io/badge/📄_Case_Study-1F2937?style=flat-square" alt="Case Study" /></a>
-      <a href="https://github.com/m-sannan/otherspe"><img src="https://img.shields.io/badge/💻_GitHub-24292E?style=flat-square&logo=github" alt="GitHub" /></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://ps5-shelf.vercel.app/">
-        <img src="./assets/card-crate.svg" width="100%" alt="Crate" />
-      </a>
-      <br />
-      <a href="https://ps5-shelf.vercel.app/"><img src="https://img.shields.io/badge/🚀_Live_Demo-3B82F6?style=flat-square&logoColor=white" alt="Demo" /></a>
-      <a href="https://msannan.vercel.app/crate.html"><img src="https://img.shields.io/badge/📄_Case_Study-1F2937?style=flat-square" alt="Case Study" /></a>
-      <a href="https://github.com/m-sannan/ps5-shelf"><img src="https://img.shields.io/badge/💻_GitHub-24292E?style=flat-square&logo=github" alt="GitHub" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://chromewebstore.google.com/detail/staycheck/mjgdchcpacfmgocenlemmbecmcbiahkb">
-        <img src="./assets/card-staycheck.svg" width="100%" alt="StayCheck" />
-      </a>
-      <br />
-      <a href="https://chromewebstore.google.com/detail/staycheck/mjgdchcpacfmgocenlemmbecmcbiahkb"><img src="https://img.shields.io/badge/⚡_Chrome_Store-A855F7?style=flat-square&logoColor=white" alt="Web Store" /></a>
-      <a href="https://msannan.vercel.app/staycheck.html"><img src="https://img.shields.io/badge/📄_Case_Study-1F2937?style=flat-square" alt="Case Study" /></a>
-      <a href="https://github.com/m-sannan/staycheck"><img src="https://img.shields.io/badge/💻_GitHub-24292E?style=flat-square&logo=github" alt="GitHub" /></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://cloneify.framer.ai/">
-        <img src="./assets/card-cloneify.svg" width="100%" alt="Cloneify" />
-      </a>
-      <br />
-      <a href="https://cloneify.framer.ai/"><img src="https://img.shields.io/badge/🏆_Product_Hunt-F97316?style=flat-square&logoColor=white" alt="Product Hunt" /></a>
-      <a href="https://msannan.vercel.app/cloneify.html"><img src="https://img.shields.io/badge/📄_Case_Study-1F2937?style=flat-square" alt="Case Study" /></a>
-    </td>
-  </tr>
-</table>
+I liked the idea of starting voice dictation without reaching for the keyboard. So I built Vistle. You teach it a phrase, pick a keyboard shortcut and say the phrase when you want to use it.
 
-<details>
-<summary>🎒 <b>Side Quests & Weekend Experiments (Sheeto, EchoLog, NearU, Movemint...)</b></summary>
-<br />
+For example, “Hey Wispr” can start dictation in Wispr Flow. Vistle matches the phrase on your computer, so your audio stays there.
 
-* ⚡ **[Sheeto](https://6014760986164.gumroad.com/l/sheeto)** ([case study](https://msannan.vercel.app/sheeto.html) · [repo](https://github.com/m-sannan/Sheeto)) — Native macOS and Windows desktop utility that opens any local `.xlsx`, `.xls`, or `.csv` file straight into Google Sheets on double-click.
-* 🛰️ **[EchoLog](https://github.com/m-sannan/echolog)** & **[Splitwise Local](https://msannan.vercel.app/splitwise-local.html)** — Chrome extension that silently buffers background XHR/Fetch API calls for 1-click reproducible bug reports, plus a zero-paywall trip expense splitter.
-* 📡 **[NearU](https://m-sannan.github.io/nearu/)** & **[Movemint](https://m-sannan.github.io/movemint-codex/)** — Android BLE proximity POC & indie marketing codex.
-* 📂 **[SnapNotes](https://github.com/m-sannan/snapnotes)** & **[All projects index ↗](https://m-sannan.github.io/)**
+[See how it works](https://github.com/m-sannan/vistle#readme) · [Source](https://github.com/m-sannan/vistle)
 
-</details>
+## A few more projects
 
----
+- **[Cloneify](https://msannan.vercel.app/work/cloneify)** was my first Figma plugin. It copies styles across layers in a click and reached #3 on Product Hunt.
+- **[StayCheck](https://msannan.vercel.app/work/staycheck)** puts Google reviews on hotel booking pages. I got tired of switching tabs to look them up.
+- **[OthersPe](https://msannan.vercel.app/work/otherspe)** lets you scan a UPI QR code and send someone a link to pay the merchant directly.
+- **[Crate](https://msannan.vercel.app/work/crate)** is a shelf for PS5 discs that helps you remember who borrowed which game.
 
-## 📜 Quest Log & Product Teardowns
+[More things I’ve made →](https://msannan.vercel.app/tinkering)
 
-Read all 16 product teardowns and case studies on [msannan.vercel.app/blog.html](https://msannan.vercel.app/blog.html):
+## How I got here
 
-| Teardown / Deep Dive | Focus Area | Read |
-| :--- | :--- | :--- |
-| 🪙 **How might we simplify Senior citizens' experience of UPI apps?** | Fintech · Accessibility | [Read ↗](https://msannan.vercel.app/blog/how-might-we-simplify-senior-citizens-experience-of-upi-apps.html) |
-| 🛒 **How to improve the Cart Conversion rate? (Blinkit vs. Zepto)** | Quick Commerce · Growth | [Read ↗](https://msannan.vercel.app/blog/how-to-improve-the-cart-conversion-rate.html) |
-| 🍔 **Decreasing missing item issues in food delivery apps (Swiggy)** | Operations & Product UX | [Read ↗](https://msannan.vercel.app/blog/how-might-we-decrease-missing-item-issues-in-food-delivery-apps-using-swiggy.html) |
-| 🍟 **How can we use Psychology to make customers spend more? (KFC & McDonald's)** | Consumer Psychology | [Read ↗](https://msannan.vercel.app/blog/how-can-we-use-psychology-to-make-customers-spend-more.html) |
-| 💼 **Why should PMs give sales demos?** | Product Leadership | [Read ↗](https://msannan.vercel.app/blog/why-should-pms-give-sales-demos.html) |
+<img src="./assets/stages.svg" width="100%" alt="I designed packaging on Fiverr from 2019 to 2021, led the gamification pod at CustomerGlu from July 2021 to January 2023 and consulted at buildd from September to November 2023. I joined Alyve Health in April 2024 and became Product Manager in April 2026." />
 
----
+[More about my work →](https://msannan.vercel.app/work)
 
-## 🏆 High Scores
+## Things I’ve written
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=m-sannan&show_icons=true&theme=github_dark&bg_color=00000000&hide_border=true&hide=issues,contribs" alt="GitHub stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=m-sannan&layout=compact&theme=github_dark&bg_color=00000000&hide_border=true" alt="Top langs" />
-</p>
+- [How could UPI be easier for older adults to use?](https://msannan.vercel.app/writing/how-might-we-simplify-senior-citizens-experience-of-upi-apps)
+- [What could Swiggy do about missing items?](https://msannan.vercel.app/writing/how-might-we-decrease-missing-item-issues-in-food-delivery-apps-using-swiggy)
+- [Why should product managers give sales demos?](https://msannan.vercel.app/writing/why-should-pms-give-sales-demos)
+
+If you’ve got a product question or a favourite shawarma spot in Bangalore or Chennai, [say hi](mailto:msannan121@gmail.com).
