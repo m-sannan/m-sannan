@@ -1,10 +1,10 @@
 <img src="./assets/banner.svg" width="100%" alt="Hi, I’m Sannan." />
 
-I’m a product manager based in Bangalore. At [Alyve Health](https://www.alyve.health/), I work on how people book a consultation, order medicines and pay for care.
+I’m a product manager based in Bangalore. At [Alyve Health](https://www.alyve.health/), I lead the work on doctor consultations and pharmacy, and co-own UPI payments.
 
 I started out designing packaging on Fiverr. Somewhere between designing boxes and working on software, I picked up a habit of building things for problems I keep running into.
 
-[Portfolio](https://msannan.vercel.app/) · [Writing](https://msannan.vercel.app/writing) · [LinkedIn](https://www.linkedin.com/in/mohammedsannan/) · [Email](mailto:msannan121@gmail.com)
+[Portfolio](https://msannan.vercel.app/) · [Work](https://msannan.vercel.app/work) · [Writing](https://msannan.vercel.app/writing) · [LinkedIn](https://www.linkedin.com/in/mohammedsannan/) · [Email](mailto:msannan121@gmail.com)
 
 ## Two things I’ve been working on
 
@@ -20,9 +20,9 @@ With Sheeto set as the default app, I double-click the file and a new Google She
 
 I liked the idea of starting voice dictation without reaching for the keyboard. So I built Vistle. You teach it a phrase, pick a keyboard shortcut and say the phrase when you want to use it.
 
-For example, “Hey Wispr” can start dictation in Wispr Flow. Vistle matches the phrase on your computer, so your audio stays there.
+For example, “Hey Wispr” can start dictation in Wispr Flow. Vistle matches the phrase locally. Once dictation starts, the app you open handles the audio.
 
-[See how it works](https://github.com/m-sannan/vistle#readme) · [Source](https://github.com/m-sannan/vistle)
+[Download Vistle](https://github.com/m-sannan/vistle/releases/tag/v0.2.0) · [How it works](https://github.com/m-sannan/vistle#how-it-works)
 
 ## A few more projects
 
@@ -35,7 +35,21 @@ For example, “Hey Wispr” can start dictation in Wispr Flow. Vistle matches t
 
 ## How I got here
 
-<img src="./assets/stages.svg" width="100%" alt="I designed packaging on Fiverr from 2019 to 2021, led the gamification pod at CustomerGlu from July 2021 to January 2023 and consulted at buildd from September to November 2023. I joined Alyve Health in April 2024 and became Product Manager in April 2026." />
+**Alyve Health · Apr 2024–present**
+
+I joined as a Product Associate and became a Product Manager in April 2026. Alongside consultations, pharmacy and payments, I work on family health plans through Alyve Flex.
+
+**buildd (Flexiple) · Sep–Nov 2023**
+
+As a Product & Retention Consultant, I worked on buildd Wallet, the content feed and what brought people back to Challenges.
+
+**CustomerGlu · Jul 2021–Jan 2023**
+
+As an Associate Product Manager, I led the team building streaks, scratch cards and rewards for consumer apps.
+
+**Fiverr · 2019–2021**
+
+I designed product packaging. A box on a crowded shelf taught me how quickly something has to make sense.
 
 [More about my work →](https://msannan.vercel.app/work)
 
