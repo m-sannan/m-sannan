@@ -1,4 +1,4 @@
-<img src="./assets/desk.svg" width="100%" alt="Hey, I'm Sannan. A desk overlooking Bangalore as afternoon turns to night." />
+<img src="./assets/bangalore.svg" width="100%" alt="Hey, I'm Sannan. A desk overlooking Bangalore as afternoon turns to night." />
 
 I'm a product manager at Alyve Health in Bangalore. I lead the work on doctor consultations and pharmacy. Before that, I worked on gamification for many D2C startups at CustomerGlu.
 
