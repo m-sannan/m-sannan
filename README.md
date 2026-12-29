@@ -8,19 +8,19 @@ On weekends I build small tools for myself.
 
 Most of what you'll find here started with me getting annoyed at something and wondering how hard it'd be to fix it myself.
 
-<img src="./assets/marks/vistle.svg" width="16" alt=""> **[Vistle](https://github.com/m-sannan/vistle)** · Desktop app<br>
+<img src="./assets/marks/vistle.svg" width="16" align="middle" alt=""> **[Vistle](https://github.com/m-sannan/vistle)** · Desktop app<br>
 Say a phrase and Vistle presses a keyboard shortcut for you. I use it to start voice typing hands-free.
 
-<img src="./assets/marks/cloneify.png" width="16" alt=""> **[Cloneify](https://msannan.vercel.app/work/cloneify)** · Figma plugin<br>
+<img src="./assets/marks/cloneify.png" width="16" align="middle" alt=""> **[Cloneify](https://msannan.vercel.app/work/cloneify)** · Figma plugin<br>
 Copy styles between layers without messing up the layout. I built it over a weekend and it finished #3 on Product Hunt.
 
-<img src="./assets/marks/staycheck.png" width="16" alt=""> **[StayCheck](https://github.com/m-sannan/staycheck)** · Chrome extension<br>
+<img src="./assets/marks/staycheck.png" width="16" align="middle" alt=""> **[StayCheck](https://github.com/m-sannan/staycheck)** · Chrome extension<br>
 Read Google Maps reviews without leaving the hotel booking page.
 
-<img src="./assets/marks/sheeto.svg" width="16" alt=""> **[Sheeto](https://github.com/m-sannan/Sheeto)** · Desktop utility<br>
+<img src="./assets/marks/sheeto.svg" width="16" align="middle" alt=""> **[Sheeto](https://github.com/m-sannan/Sheeto)** · Desktop utility<br>
 Double-click a CSV or Excel file to open it in Google Sheets.
 
-<img src="./assets/marks/otherspe.png" width="16" alt=""> **[OthersPe](https://github.com/m-sannan/otherspe)** · Web app<br>
+<img src="./assets/marks/otherspe.png" width="16" align="middle" alt=""> **[OthersPe](https://github.com/m-sannan/otherspe)** · Web app<br>
 Scan a shop's UPI QR code and send someone a link so they can pay the shop directly.
 
 [More experiments →](https://msannan.vercel.app/tinkering)
